@@ -1,0 +1,70 @@
+body {
+    background-color: #e9ddc5;
+    color: #50372c;
+    text-align: center;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+#container {
+    width: 700px;
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 5px double #8e3328;
+    background-color: #f7eedb;
+}
+
+h1 {
+    color: #8e3328;
+    font-size: 46px;
+    margin: 10px;
+}
+
+h2 {
+    color: #536444;
+    font-size: 15px;
+    margin: 5px;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 10px;
+}
+
+p {
+    font-size: 16px;
+    margin: 12px auto;
+    width: 90%;
+}
+
+.flowers {
+    display: block;
+    height: 190px;
+    max-width: 90%;
+    margin: 12px auto;
+    border: 2px solid #536444;
+}
+
+.details {
+    border-top: 2px solid #536444;
+    border-bottom: 2px solid #536444;
+    margin: 12px auto;
+    padding: 6px;
+}
+
+.button {
+    display: block;
+    width: 250px;
+    margin: 15px auto;
+    padding: 12px;
+    background-color: #8e3328;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #536444;
+}
+
+.small {
+    font-size: 13px;
+    margin: 8px auto;
+}
